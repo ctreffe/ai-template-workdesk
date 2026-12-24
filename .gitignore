@@ -1,0 +1,88 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local tool environments
+.venv/
+venv/
+env/
+node_modules/
+
+# Local tool caches
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.npm/
+
+# Local AI/tool workspace files
+.codex-input/
+.codex-cache/
+.codex-tmp/
+.codex-output/
+TROUBLESHOOTING.local.md
+RETROSPECTIVE_PATHS.local.md
+RESTRICTED_STORAGE.local.md
+/.codex/config.toml
+/.codex/restricted-storage.original.toml
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Logs
+*.log
+logs/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local generated or private files
+/generated/
+deliverables/
+
+# External files and sources
+/input/intake/**
+!/input/intake/README.md
+/input/restricted/**
+!/input/restricted/README.md
+/input/local/**
+!/input/local/README.md
+/input/CATALOG.local.md
+/input/PATHS.local.md
+
+# Project materials
+/materials/local/**
+!/materials/local/README.md
+/materials/PATHS.local.md
+
+# Temporary working files
+/temp/*
+!/temp/README.md
+!/temp/restricted/
+/temp/restricted/*
+!/temp/restricted/README.md
+
+# Non-secret device-specific Git route bindings and evidence
+/GIT_TRANSPORT.local.md
+
+# Approved local Codex configuration transaction state
+/CODEX_CONFIG.local.md
+/.codex/config-recovery/
+
+# Device-local ordinary synchronized project root
+/storage.local.json
+
+# Device-local tool inventory or pointer
+/TOOLS.local.md
+
+# Device-local session source scope and ownership record
+/session.local.json
