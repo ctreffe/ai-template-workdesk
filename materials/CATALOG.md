@@ -4,6 +4,10 @@ Record every retained project material, including externally stored files.
 All listed materials are approved for assistant access. Storage, Git
 versioning and external sharing remain separate properties.
 
+For Task resources, record the owning Task ID in Notes. Consumers cite
+this stable resource ID in their own contexts. Keep sensitive metadata
+in the approved ignored catalog. See [Task ownership](../WORKFLOW.md#keep-resources-with-their-owner).
+
 | ID | Description | Based on | Storage | Repository path or logical external location | Creation or transformation | Format | Integrity | Last verified | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `<material-id>` | `<purpose and contents>` | `<input/material IDs or none>` | `<local | versioned | external>` | `<relative path or logical location>` | `<tool, script or manual process>` | `<format>` | `<checksum or validation>` | `<date>` | `<limitations or handling notes>` |

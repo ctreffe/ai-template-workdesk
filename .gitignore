@@ -63,6 +63,11 @@ deliverables/
 /materials/local/**
 !/materials/local/README.md
 /materials/PATHS.local.md
+/materials/CATALOG.local.md
+
+# Local Workdesk deliverables
+/output/*
+!/output/README.md
 
 # Temporary working files
 /temp/*

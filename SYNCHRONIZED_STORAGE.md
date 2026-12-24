@@ -10,7 +10,7 @@ already approved mapping does not require that skill or repeat setup.
 
 Copy storage.local.example.json to ignored storage.local.json and set project_root
 once to the absolute ordinary synchronized project directory. Resolve file roles
-within each work unit or directly at the root for a single unit. Use
+inside the owning Task folder, including for the first Task. Use
 sync:<project-id>/... references and verify PROJECT_ID.txt before use. Keep provider
 operations and publication separate.
 
@@ -28,8 +28,8 @@ provider API or broad inventory is performed.
 ## Ordinary storage boundaries
 
 Follow the [project layout](#host-protection-models-and-project-first-layout)
-on every host. Keep each peer unit above its roles. Use `shared/` for
-resources common to several units. Only single-unit projects may omit the unit.
+on every host. Keep each Task above its roles. Follow [WORKFLOW.md](WORKFLOW.md)
+for ownership and reuse. Consumers reference the original by ID.
 
 This new external project area contains only content already approved for the
 agent and the provider. Do not mirror repository `local`, `versioned`, `intake`
@@ -129,11 +129,11 @@ folders directly below the project, then use the established file roles:
         output/
 ```
 
-A single-unit project can use those roles directly under its project folder.
+Keep the Task folder even when only one Task exists.
 Add only needed roles and preserve domain-specific source, review and output
 rules. For ordinary storage, keep one `PROJECT_ID.txt` at the project root.
 Use the work-unit folder's exact name in logical references, for example
-`sync:project-a/guide-a/materials/figure.png`. Catalog owners, stable artifact
+`sync:project-a/0001 - route-planner/materials/figure.png`. Catalog owners, stable artifact
 IDs and source provenance still apply. Keep `project_root` at the project
 directory. Record the selected layout in the project guidance or local mapping
 and use it for new work. Migrate existing stores by exact approved selection.
@@ -160,14 +160,13 @@ For peer tasks and subprojects, keep their approved originals, working materials
 
 ## One catalog identity, different physical locations
 
-Use the exact unit name, or `shared` for shared files. Omit `<work-unit>/`
-only in single-unit projects.
+Use the owning Task folder for `<work-unit>`. Under repository storage, append the Task folder to the local role directory before any research subfolder.
 
 | Artifact | Repository location when local | External location | Catalog owner |
 | --- | --- | --- | --- |
 | Unchanged approved original | `input/local/` | `sync:<project-id>/<work-unit>/input/<file>` | `input/CATALOG.md` |
 | Created/transformed retained material | `materials/local/` | `sync:<project-id>/<work-unit>/materials/<file>` | `materials/CATALOG.md` |
-| Research report or generated dataset | `materials/local/research/` | `sync:<project-id>/<work-unit>/materials/research/<file>` | Separate IDs in `materials/CATALOG.md` |
+| Research report or generated dataset | `materials/local/<work-unit>/research/` | `sync:<project-id>/<work-unit>/materials/research/<file>` | Separate IDs in `materials/CATALOG.md` |
 | Deliberately synchronized deliverable | Domain-specific `output/` | Optional `sync:<project-id>/<work-unit>/output/` | Existing deliverable record |
 
 External catalogs use storage `external`, not `local` or `versioned`. Record one
@@ -255,14 +254,14 @@ Research uses [the material storage rule](materials/README.md#research-storage-a
 
 ```powershell
 ./scripts/Test-ExternalStorage.ps1 -ProjectPath '<absolute-project-directory>' `
-    -ProjectId 'project-a' -RelativeFile 'input/source.pdf', 'materials/research/report.md'
+    -ProjectId 'project-a' -WorkUnit '0001 - route-planner' -RelativeFile 'input/source.pdf', 'materials/research/report.md'
 ```
 
 In `sync/<project-id>/` exact project-relative selections can include
 root catalogs and any nested folders. Folder names do not restrict access.
 For independent paths the helper keeps its narrower role selectors.
 
-For the work-unit layout, add `-WorkUnit 'guide-a'` and pass paths within that
+For Task files, use `-WorkUnit '0001 - route-planner'` and pass paths within that
 unit, for example `-RelativeFile 'materials/figure.png'`. Use one exact folder
 name of 1–64 ASCII letters, digits, spaces, underscores or hyphens, beginning
 with a letter or digit and with no trailing space. Role, protected and reserved

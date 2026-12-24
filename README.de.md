@@ -1,8 +1,8 @@
-# AI Project Template
+# AI Workdesk Template
 
-[![Status](https://img.shields.io/badge/status-stable-green)](VERSION)
-[![Version](https://img.shields.io/github/v/tag/ctreffe/ai-template-project?label=version)](CHANGELOG.md)
-[![License](https://img.shields.io/github/license/ctreffe/ai-template-project)](LICENSE)
+[![Status](https://img.shields.io/badge/status-in%20development-blue)](VERSION)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue)](CHANGELOG.md)
+[![License](https://img.shields.io/github/license/ctreffe/ai-template-workdesk)](LICENSE)
 
 > [!NOTE]
 > **KI-Zusammenarbeit**
@@ -10,9 +10,9 @@
 > Dieses Repository wird in Mensch-KI-Zusammenarbeit entwickelt und gepflegt.
 > Die fachliche Kontrolle bleibt beim Maintainer.
 >
-> Dieses Repository pflegt das generische AI Project Template.
->
-> Das Template dokumentiert Praktiken für KI-gestützte Zusammenarbeit, Kontextübergaben, Decision Records und Repository-Konventionen für strukturierte Projektarbeit.
+> Das AI Workdesk Template unterstützt die langfristige Zusammenarbeit an
+> thematisch verbundenen Aufgaben. Jede Task hat einen eigenen Kontext und
+> verwaltet ihre Ressourcen.
 >
 > Der Kollaborationsvertrag wird in [COLLABORATION.md](COLLABORATION.md) gepflegt.
 
@@ -48,9 +48,15 @@
 Die [Template-Mission](PHILOSOPHY.md#template-mission) beschreibt Zweck,
 angestrebte Ergebnisse und Grenzen. Konkrete Projektziele bleiben beim Maintainer.
 
-Das AI Project Template ist ein generischer Ausgangspunkt für Projekte, die von strukturierter Zusammenarbeit, explizitem Kontext, dokumentierten Entscheidungen und zuverlässiger Übergabe zwischen Arbeitssitzungen profitieren. Es ist bewusst nicht auf Softwareentwicklung beschränkt: Es unterstützt Forschung, Planung, Konzeptarbeit, Prozessgestaltung, operative Projekte und gemischte Projekttypen.
+Ein Workdesk ist ein dauerhafter Arbeitsplatz für ein Thema. Heute vergleichst
+Du zwei Routen, morgen erstellst Du eine Karte. Beide Tasks können denselben
+Generator verwenden. Die erste Task pflegt ihn, die zweite verweist auf seine
+Kennung und hält fest, welche Fassung sie verwendet hat.
 
-Das Template stellt ein Repository-zentriertes Kollaborationsmodell, lokale Codex-Regeln, abgegrenzte Kollaborations-Skills, erhaltene Setup-Leitlinien, einen aktuellen Projektkontext, Dokumentations- und Repository-Standards, Leitlinien für Decision Records und optionale Arbeitsordner bereit. Es ist eine Projektmethode und Repository-Grundlage, kein domänenspezifisches Framework.
+Das [Task-Register](TASKS.md) zeigt den Stand jeder Aufgabe. Der
+[Arbeitsablauf](WORKFLOW.md) erklärt, wie Du eine Task anlegst, fortsetzt
+und Ergebnisse prüfst. Die [Dokumentpflege](DOCUMENT_WORKFLOW.md) bleibt
+Teil der jeweiligen Task.
 
 ## Kernprinzip
 
@@ -65,19 +71,22 @@ Die öffentlichen AI-Templates bilden ein kleines Templateverse: eine Familie ve
 - Das [AI Project Template](https://github.com/ctreffe/ai-template-project) ist der generische Ausgangspunkt für strukturierte Projektarbeit, Forschung, Planung, Konzeptarbeit, Prozessgestaltung und gemischte Projekte.
 - Das [AI Dev Template](https://github.com/ctreffe/ai-template-dev) ist für entwicklungsorientierte Projekte gedacht, in denen Code, Skripte, Automatisierung, Validierung, Architektur oder Release-Workflows zentral sind.
 - Das [AI Documentation Template](https://github.com/ctreffe/ai-template-docs) ist für technische Dokumentationsprojekte wie Benutzer- und Administrationshandbücher, Betriebsanweisungen, Tutorials, Migrationsleitfäden und Dokumentationswebsites gedacht.
+- Das [AI Workdesk Template](https://github.com/ctreffe/ai-template-workdesk) organisiert zusammengehörige Aufgaben in einem dauerhaften Arbeitsbereich mit wiederverwendbaren Ressourcen und flexibler Werkzeugwahl.
 
 ## Wann dieses Template geeignet ist
 
-Verwende das Project Template, wenn die Projektform noch offen ist oder mehrere Arbeitsarten ein gemeinsames Projektgedächtnis benötigen. Es eignet sich gut für Discovery, Planung, Forschung, Koordination, Prozessgestaltung und Projekte, die später stärker spezialisiert werden können.
+Wähle Workdesk, wenn ein Thema bleibt und die Aufgaben wechseln. Auch eine
+kurze Rückfrage kann zur laufenden Task gehören. Werkzeuge und Prüfschritte
+richten sich nach dem jeweiligen Ergebnis.
 
-Beginne mit einem spezialisierten Template, wenn die primäre Arbeit bereits feststeht:
+Nach der Einrichtung kannst Du zum Beispiel so beginnen:
 
-- das Dev Template für Implementierung, Tests, Automatisierung und Releases;
-- das Documentation Template für zielgruppenorientierte technische Dokumentation und Veröffentlichung;
-Hybride Projekte können gezielt spezialisierte Workflows kombinieren, etwa aus
-Dev und Documentation, und dabei ihre eigene zusammenhängende Mission bewahren.
-Wenn sich ein Projekt klar spezialisiert, dokumentiere den Übergang und übernimm
-das passende Quelltemplate; arbeite nicht dauerhaft ohne dessen passende Methoden weiter.
+1. `$add-task Vergleiche zwei Routen für unsere nächste Tour.`
+2. `Setze TASK-0001 fort und berücksichtige die neue Streckenlänge.`
+3. `$review-task Prüfe TASK-0001 vor dem Abschluss.`
+
+Die ID ist ein Beispiel. Das Register startet leer. Wächst eine Task zu
+einem eigenständigen Projekt, begleitet `$extract-project` den Übergang.
 
 ## Projektinitialisierung
 
@@ -187,6 +196,11 @@ lies bei Bedarf nur den passenden Detailabschnitt.
 | [`manage-codex-config`](.agents/skills/manage-codex-config/SKILL.md) | Agent oder explizit | Verwaltet die eigene Projektkonfiguration, gemeinsame Setup-/Schutzänderungen und Wiederherstellung. |
 | [`start-project`](.agents/skills/start-project/SKILL.md) | Explizit | Initialisiert ein neues, noch nicht eingerichtetes abgeleitetes Projekt anhand der erhaltenen Setup-Leitlinien. |
 | [`review-project`](.agents/skills/review-project/SKILL.md) | Explizit | Erstellt eine umfassende neutrale Bestandsaufnahme des Projektzustands und der Evidenzlücken. |
+| [`add-task`](.agents/skills/add-task/SKILL.md) | Agent oder explizit | Legt eine beauftragte Task mit Kontext, Ressourcen und Registereintrag an. |
+| [`review-document`](.agents/skills/review-document/SKILL.md) | Explizit | Prüft ein Task-Dokument und nennt konkrete Verbesserungen. |
+| [`revise-document`](.agents/skills/revise-document/SKILL.md) | Explizit | Überträgt akzeptierte Rückmeldungen aus DOCX oder PDF in die gepflegte Quelle. |
+| [`review-task`](.agents/skills/review-task/SKILL.md) | Explizit | Prüft eine Workdesk-Task, ihre Ressourcen, Ergebnisse und Fortsetzbarkeit ohne Änderungen. |
+| [`extract-project`](.agents/skills/extract-project/SKILL.md) | Explizit | Plant oder vollzieht die freigegebene Ausgliederung einer Task in ein eigenes Projekt und erhält Zuständigkeiten und Verweise. |
 | [`manage-external-storage`](.agents/skills/manage-external-storage/SKILL.md) | Explizit | Richtet optionalen externen Speicher ein, bindet einen Host an oder prüft ausgewählte lokale Dateien. |
 | [`update-session`](.agents/skills/update-session/SKILL.md) | Explizit | Aktualisiert auf ausdrücklichen Aufruf eine freigegebene Session-Kopie des aktuellen Arbeitsstands. |
 | [`manage-restricted-storage`](.agents/skills/manage-restricted-storage/SKILL.md) | Explizit | Richtet einen gesperrten Bereich ein, pflegt freigegebene Metadaten und trennt Einrichtung von Schutznachweisen. |
@@ -296,26 +310,19 @@ Dateien behalten ihre gepflegten Orte.
 
 ## Empfohlener Workflow
 
-Projekte entwickeln sich von der Maintainer-Intention aus in kleinen, prüfbaren Projektschleifen:
+1. Bestimme, ob Du eine bestehende Task fortsetzt, eine Idee vormerkst
+   oder mit `$add-task` eine neue Aufgabe anlegst.
+2. Lies den Eintrag in [TASKS.md](TASKS.md) und den zugehörigen Kontext.
+   Wähle die für das Ergebnis nötigen Quellen, Werkzeuge und Prüfungen.
+3. Verweise auf fremde Ressourcen über ihre Katalog-ID. Änderungen am
+   Original bleiben bei der verantwortlichen Task.
+4. Prüfe das Ergebnis und aktualisiere den Kontext. Ändere den Status im
+   Register nur, wenn sich der Stand der Task tatsächlich geändert hat.
+5. Halte die Arbeitsrunde mit `$handoff-task` fest. Eine abgeschlossene
+   Runde kann eine offene Task hinterlassen.
 
-```text
-Intention -> Roadmap -> Erzeugen -> Prüfen -> Abgleichen -> Festhalten -> Fortsetzen
-```
-
-1. Ermittle oder bestätige die Repository-Baseline.
-2. Prüfe Maintainer-Intention, gewünschten Endzustand und aktuelle Roadmap.
-3. Wähle den kleinsten sinnvollen Schritt, der Unsicherheit reduziert oder ein prüfbares Ergebnis erzeugt.
-4. Erzeuge oder überarbeite die relevante Projektdatei, das Ergebnis oder andere Projektinhalte.
-5. Prüfe oder validiere das Ergebnis und mache Einschränkungen sichtbar.
-6. Aktualisiere betroffenen Kontext, Dokumentation und Decision Records.
-7. Bereite einen regulären Arbeits-Commit mit passendem Conventional-Commit-Präfix vor.
-8. Fahre fort, bis das Milestone-Ziel erreicht ist.
-9. Schließe den Milestone separat ab, indem aktueller Zustand, Versionierung und Historie abgeglichen werden.
-
-Reguläre neue Aufgaben verwenden den schlanken Skill `start-task`. Rufe
-`$review-project` für eine umfassende neutrale Bestandsaufnahme,
-`$sync-template` für Quelltemplate-Aktualisierungen, `$check-consistency` für
-interne Diagnose und `$perform-retrospective` für eine Zusammenarbeitsschau auf.
+Für die gezielte Prüfung einer Task nutze `$review-task`. Die Bestandsaufnahme
+des gesamten Projekts bleibt `$review-project` vorbehalten.
 
 ## Git-Index und geschützte Git-Aktionen
 
@@ -340,14 +347,16 @@ Decision Records bewahren, warum folgenreiche Entscheidungen getroffen wurden. W
 - **ADR — Architecture Decision Record:** technische Architektur, Tooling, Formate, Automatisierung oder eine andere dauerhafte technische Struktur in einem abgeleiteten Projekt.
 - **DDR — Documentation Decision Record:** Dokumentationsstruktur, Terminologie, zielgruppenorientiertes Material, Veröffentlichungsregeln oder Dokumentations-QA.
 
-Das generische Template verwendet standardmäßig PDRs und erklärt das Modell in [DECISIONS.md](DECISIONS.md). Verwende [decisions/](decisions) nur für Entscheidungen, deren Begründung für zukünftige Mitwirkende relevant bleibt; kleine Routineentscheidungen benötigen keinen Record.
+Das Workdesk-Template verwendet standardmäßig PDRs und erklärt das Modell in [DECISIONS.md](DECISIONS.md). Verwende [decisions/](decisions) nur für Entscheidungen, deren Begründung für zukünftige Mitwirkende relevant bleibt; kleine Routineentscheidungen benötigen keinen Record.
 
 ## Repository-Struktur
 
 ### Einstiegspunkte und Projektgedächtnis
 
 - **`README.md` und `README.de.md`** führen auf Englisch und Deutsch in das Projekt ein, erklären den Einstieg und verlinken die vertiefenden Regeln.
-- **`PROJECT_CONTEXT.md`** ist der primäre Wiedereinstiegspunkt. Die Datei hält aktuelle Intention, Status, Roadmap, Baseline, Validierungsstand, offene Entscheidungen und den nächsten sinnvollen Schritt fest, statt die vollständige Projekthistorie zu duplizieren.
+- **[TASKS.md](TASKS.md)** führt den Status und den Verweis auf den internen Kontext jeder Task.
+- **[WORKFLOW.md](WORKFLOW.md)** beschreibt Anlage, Wiederaufnahme und Ressourcennutzung.
+- **`PROJECT_CONTEXT.md`** enthält den gemeinsamen Zweck, geltende Vorgaben und die Roadmap des Workdesks.
 - **`CHANGELOG.md` und `VERSION`** beschreiben abgeschlossene Zustände und die Versionshistorie. Sie werden aktualisiert, wenn ein versionierter Milestone abgeschlossen ist, nicht bereits bei Arbeitsbeginn.
 
 ### Zusammenarbeit und Betriebsregeln
@@ -415,7 +424,7 @@ Halte Source-Template-Version und -Commit, Initialisierungsstatus, letzte Harmon
    auf dem schlanken Weg höchstens sechs unbeantwortete Grundfragen, während
    der Agent die übrigen Setup-Dateien automatisch anwendet.
 3. Prüfe den initialisierten Repository-Zustand, die Validierungsergebnisse und den vorgeschlagenen ersten Commit.
-4. Lasse den Agenten `PROJECT_CONTEXT.md` während der späteren Arbeit als kompakte Projektübergabe aktuell halten.
+4. Pflege gemeinsame Regeln in `PROJECT_CONTEXT.md` und den Stand der einzelnen Task in ihrem Kontext.
 5. Arbeite in kleinen Dateien, Ergebnissen oder Änderungen, die aus der vom Maintainer definierten Intention, Grenzen und Erfolgskriterien abgeleitet sind.
 6. Unterscheide Rohinputs, geprüfte Derivate und erzeugte Outputs, bevor Zugriff, Versionierung oder Veröffentlichung freigegeben werden.
 7. Dokumentiere folgenreiche Entscheidungen in `decisions/` und validiere Ergebnisse, bevor sie als abgeschlossen dargestellt werden.
@@ -427,7 +436,7 @@ Halte Source-Template-Version und -Commit, Initialisierungsstatus, letzte Harmon
 
 ## Tool-Setup für Maintainer
 
-Das generische Template hat keine verpflichtende domänenspezifische Toolchain. Eine praktische lokale Baseline ist:
+Das Workdesk-Template hat keine verpflichtende domänenspezifische Toolchain. Eine praktische lokale Baseline ist:
 
 - [Git](https://git-scm.com/downloads) und ein vom Maintainer kontrollierter Client wie [GitHub Desktop](https://desktop.github.com/download/);
 - ein Text- oder Markdown-Editor wie [Visual Studio Code](https://code.visualstudio.com/download);
@@ -441,7 +450,7 @@ Bevorzuge projektlokale Umgebungen wie `.venv/` oder `node_modules/` gegenüber 
 
 Nutze `$sync-template`, um ein konkretes Projekt mit einer verifizierten Source-Template-Baseline zu vergleichen und ausgewählte Entwicklungen zu übernehmen. Verwende `$check-consistency` getrennt für interne Widersprüche und `$perform-retrospective` für Kollaborationspraktiken, Übergaben, Entscheidungsfindung und Arbeitsrhythmus. Gemischte Projekte können sowohl generische Verbesserungen als auch Hinweise darauf liefern, dass ein stärker spezialisiertes Template langfristig besser geeignet ist.
 
-Behandle Beobachtungen aus einem abgeleiteten Projekt als Kandidaten und nicht als automatische Template-Regeln. Prüfe, ob sie wiederholt auftreten, außerhalb ihres ursprünglichen Kontexts nützlich bleiben und in das generische Template oder eine Domänenspezialisierung gehören. Abgeleitete Projekte und ihre Decision Records bleiben für projektspezifische Entscheidungen maßgeblich.
+Behandle Beobachtungen aus einem abgeleiteten Projekt als Kandidaten und nicht als automatische Template-Regeln. Prüfe, ob sie wiederholt auftreten, außerhalb ihres ursprünglichen Kontexts nützlich bleiben und in das Workdesk-Template oder eine Domänenspezialisierung gehören. Abgeleitete Projekte und ihre Decision Records bleiben für projektspezifische Entscheidungen maßgeblich.
 
 Der Maintainer koordiniert die templateübergreifende Weiterentwicklung in einem privaten Governance-Repository namens `ai-templateverse`. Es dokumentiert gemeinsame Konventionen, bewusste Spezialisierungen und Evidenz aus abgeleiteten Projekten. Das Repository wird bewusst nicht verlinkt, da Template-Nutzer:innen keinen Zugriff darauf benötigen.
 

@@ -2,16 +2,13 @@
 
 ## Template Mission
 
-Provide a generic foundation for projects outside a clear specialist fit:
-work with emerging workflows, unusually specific purposes that do not justify
-a separate template, and hybrid projects spanning several domains. Make intent,
-context, decisions and useful outcomes understandable and easy to continue.
+Keep a lasting workspace for related assignments, from a brief comparison to
+a recurring report. Make it easy to resume one Task without reconstructing
+the entire project. Select methods and tools for the result at hand.
 
-A hybrid may deliberately combine specialist workflows, such as Dev and Docs,
-while retaining its coherent project mission and each adopted workflow's source
-and boundaries. When a project clearly specializes, select and adopt the fitting
-source template rather than indefinitely continuing without its methods. A
-hybrid need not be forced into one category; source changes remain deliberate.
+Each Task owns its resources. A consumer records what it used, why and when
+it needs a refresh. The Workdesk keeps common intent and operating rules.
+A useful result and a clear next step matter more than the volume of records.
 
 ## Mission Ownership
 
@@ -26,7 +23,7 @@ retrospectives; mission drift requires a maintainer decision, not silent rewriti
 
 # Project Philosophy
 
-The AI Project Template is based on the idea that good project work is easier to continue when intent, context, decisions and outputs are visible in the repository.
+A Task can span many conversations. Its context should tell the next person what to do, which source to use and what has already been checked.
 
 The repository should become the project memory.
 
@@ -52,7 +49,8 @@ Structure should serve that intent.
 
 Chat history is useful during collaboration, but it is not a reliable long-term project record.
 
-Important context should be moved into repository documents, especially `PROJECT_CONTEXT.md`, PDRs and relevant documentation.
+Keep shared decisions in project guidance and Task-specific evidence in
+the internal Task context. Put only safe references in versioned records.
 
 ---
 
@@ -74,17 +72,13 @@ The goal is not to create bureaucracy. The goal is to make future continuation e
 
 ---
 
-# Generic, Hybrid and Specialized Projects
+# When a Task grows
 
-Some projects begin with an open purpose, combine multiple domains or need
-unusually specific workflows. A hybrid may remain generic while deliberately
-adopting selected specialist methods and preserving their provenance.
-
-When the project clearly focuses on a specialist domain, adopt the fitting
-source template through a deliberate local decision, for example Dev for
-software/tooling or Documentation for maintained technical documents. Preserve
-the project's mission and work during the transition; no automatic migration
-follows from a review observation.
+Choose specialist methods when a Task needs them. A script can have tests,
+a document can have a review cycle and a recurring result can have a build
+procedure. If the work needs a separate audience, release cycle or access
+boundary, consider [extract-project](.agents/skills/extract-project/SKILL.md).
+Keep the Workdesk and remaining Tasks usable throughout the transition.
 
 ---
 

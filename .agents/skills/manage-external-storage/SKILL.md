@@ -31,9 +31,9 @@ missing decisions. On setup or host change apply the
 [host protection decision](../../../SYNCHRONIZED_STORAGE.md#host-protection-decision).
 Verify selective sync and alternative routes or require effective local
 protection before activation. Keep unresolved dependencies pending.
-Map only the ordinary project root. For peer work units place each unit
-above its roles. Use only needed roles directly for a single unit unless
-local rules specify a layout. Keep handoff, session and protected areas
+Map only the ordinary project root. Use the owning Task folder above its
+roles even for one Task. Check [WORKFLOW.md](../../../WORKFLOW.md).
+Keep handoff, session and protected areas
 separate. No profile edit or protected access follows from this skill.
 The external area is for approved agent-readable, unversioned files; keep
 repository-only classifications in the repository. Preserve existing markers

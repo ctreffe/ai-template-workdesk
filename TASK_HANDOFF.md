@@ -1,41 +1,28 @@
 # Task handoff
 
-Status: completed (configuration loading and Git setup-readiness source contract)
-Date: 2026-11-15
+Status: completed (Workdesk source setup)
+Date: 2026-12-24
 
 ## Outcome
 
-CODEX_CONFIGURATION.md and manage-codex-config now require an approved effective
-permission-profile default and safe actual-client load evidence before saving.
-The profile procedure preserves existing defaults and supplies a complete example.
-GIT_TRANSPORT.md owns setup readiness for local read, exact staging, commit,
-authenticated remote read, fetch and actual push. Initialization/setup and storage
-usability route there; only deliberate read-only scope or explicit maintainer
-exclusions narrow the gate. Missing authority or evidence remains pending.
-
-Governance TVDR-0089 owns this source-development decision and its coordinated
-evidence. Existing local domain, access, recovery and credential rules remain.
-No active configuration, runtime, credentials or derived project was changed.
+AI Workdesk Template 0.1.0 is in development. See [the workflow](WORKFLOW.md)
+for Task creation, ownership, context, working rounds and resumption.
+[Document work](DOCUMENT_WORKFLOW.md) stays within the Task.
+The [register](TASKS.md) starts empty. The four deferred [ideas](IDEAS.md)
+belong to the source template. Keep them out of derived projects.
 
 ## Evidence and limits
 
-All three changed skills passed this repository's Test-CodexSkill.ps1 with the
-existing Governance managed checker interpreter selected explicitly. No member
-environment was created or activated. The profile example parsed and loaded in
-an isolated invented-only CLI 0.160.0 check. Source review covered setup/default/
-load routing, per-operation readiness, explicit exclusions and domain preservation.
-Selected local Markdown checks are recorded with the coordinated Governance
-implementation evidence. These are source/CLI results, not independent live-agent,
-Desktop protection, actual project initialization or Git acceptance evidence.
-
-Source implementation and its checks performed no Git mutation, live
-config/host change, installation or publication. Later authorized versioning
-is a separate workflow.
-Domain runtime/render/data/worker checks are not applicable. Full suites,
-whitespace, release and milestone gates were not run at this bounded source stage.
+The affected skills passed the local validator. Both catalogs cover 26
+skills. Synthetic storage checks resolved two Task contexts and verified
+one borrowed resource at its owner, no duplicate at the consumer and
+rejection of a wrong project marker. Scenario review covered interrupted
+Task setup and an extraction with conflicting files. No live migration,
+document processing, provider sync or derived-project setup was performed.
 
 ## Continuation
 
-No selected source implementation work remains. Existing projects adopt changes
-only when selected and retain their own activation and operation-specific
-qualification. Future tasks refresh live state; versioning is separately selected.
+No selected source setup work remains. Initialize only a separate derived
+project with `start-project`. Check its local tools, storage, permissions
+and Git readiness there. Use live Git evidence for any versioning decision.
+Full suites, whitespace and milestone gates remain separate.

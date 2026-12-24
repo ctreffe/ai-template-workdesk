@@ -1,8 +1,8 @@
 # PROJECT_CONTEXT.md
 
-# Project Context Template
+# Workdesk Context Template
 
-This document captures the current state of a project created from the AI Project Template.
+This document captures the current state of a project created from the AI Workdesk Template.
 
 This is the project-level intent and current-roadmap record. TASK_HANDOFF.md owns the bounded task continuation checkpoint.
 
@@ -21,7 +21,7 @@ Repository role:
 Source template:
 
 ```text
-AI Project Template
+AI Workdesk Template
 ```
 
 Initial template baseline:
@@ -185,7 +185,20 @@ Baseline notes:
 
 ---
 
+# Workdesk defaults
+
+- Subject, boundaries and shared conventions: <confirm during setup>
+- Task storage: <local or approved sync project ID and verification state>
+- Safe metadata, catalog rules and output handling: <agreed limits>
+- Common tools and checks: <only those already needed>
+
+Use [TASKS.md](TASKS.md) for commissioned work. Follow [WORKFLOW.md](WORKFLOW.md)
+for individual contexts and resources. Keep sensitive paths and per-Task
+details out of the project overview.
+
 # Roadmap
+
+Keep this for Workdesk-wide changes. An empty initial register is valid.
 
 - `<next step>` - `<purpose or expected result>`
 - `<later step>` - `<purpose or expected result>`
@@ -347,7 +360,9 @@ Use TASK_HANDOFF.md for the current task checkpoint. Keep only project-level unr
 | State | Authoritative owner |
 | --- | --- |
 | Project intent, constraints and current roadmap | PROJECT_CONTEXT.md |
-| Current bounded task checkpoint and next task action | TASK_HANDOFF.md |
+| Task ID, lifecycle status and context pointer | TASKS.md |
+| Task contract, assignments, results and next action | Selected TASK_CONTEXT.md |
+| Latest working round and continuation pointer | TASK_HANDOFF.md |
 | Selected upstream comparison, adoption and deferred changes | [TEMPLATE_SYNC.md](TEMPLATE_SYNC.md), only when sync is selected |
 | Durable rationale and completed history | Decision Records and CHANGELOG.md |
 

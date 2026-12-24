@@ -2,7 +2,7 @@
 
 # Repository Standards
 
-This document describes repository-level standards for projects created from the AI Project Template.
+This document describes repository-level standards for projects created from the AI Workdesk Template.
 
 ---
 
@@ -18,10 +18,11 @@ for placement, access, preflight, recovery and separately authorized removal.
 
 Within each applicable role and access root, prefer shallow folders named for
 the document, subject or subproject. Keep companion formats together, for
-example output/handbook/handbook.pdf and output/handbook/handbook.docx.
-A single deliverable may live directly in output/. Add subfolders only for
+example `handbook.pdf` and `handbook.docx` in `output/0001 - handbook/`.
+Within a Task's output folder add subfolders only for
 meaningful source roles, access boundaries, workflow, volume or tool requirements.
-Work-item and catalog IDs remain metadata, not mandatory directory names.
+Use the [Workdesk naming convention](WORKFLOW.md#start-or-resume) for the
+Task folder. Individual files and document folders need no numeric prefix.
 Use descriptive filenames and language or revision suffixes when needed to
 avoid collisions; do not add version-folder chains by default.
 
@@ -32,7 +33,9 @@ website and dependency trees may need their own structure. Rendering must
 preserve companion formats and unrelated files; cleanup needs its own authority.
 Existing projects and files are not moved or reorganized automatically.
 
-Keep generic deliverable versioning and documented project-specific roles.
+Local Task outputs under output/ are ignored by default. Choose any
+versioned deliverables deliberately. Preserve the owning Task and keep
+internal contexts out of output packages.
 
 # Repository as Project Memory
 

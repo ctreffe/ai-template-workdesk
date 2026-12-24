@@ -5,7 +5,9 @@ Synchronized external materials use provider-neutral `sync:` roots and storage
 
 `materials/` contains retained working files created within the project or
 derived by changing content from one or more external files under `input/`.
-Every material is approved for assistant access. Git versioning and external
+Every registered material is approved for assistant access. Keep safe
+metadata in CATALOG.md and sensitive details only in ignored
+`materials/CATALOG.local.md`. A path by itself grants no access. Git versioning and external
 sharing remain separate decisions.
 
 Files under `input/` remain content-unchanged. Decompression, conversion, OCR,
@@ -44,14 +46,16 @@ retain schema and record/field provenance; publication remains separate.
 
 New research reports and generated data sources stay outside Git by default.
 Prefer `sync:<project-id>/<work-unit>/materials/research/`.
-Use `shared` for cross-unit material. Omit the unit for single-unit projects.
+Use the owning Task folder as the work unit even for the first Task.
+Other Tasks cite the material ID. For maintenance of the template itself
+use the local research folder without a Task.
 Use sync only when the project's mapping,
 identity and approved write/provider scope already cover these materials and
 the destination is locally available. Use the selected project's existing
 catalog and ignored mapping; do not discover cloud folders or set up storage
 implicitly. This use of an approved mapping does not invoke a setup skill.
 
-Otherwise save under ignored `materials/local/research/` and catalog the actual
+Otherwise save under ignored `materials/local/<task-folder>/research/` and catalog the actual
 local location and any availability limitation. A missing, mismatched,
 placeholder or unsupported external destination is not permission to hydrate,
 move or transmit. If an externally stored artifact is required for the task,

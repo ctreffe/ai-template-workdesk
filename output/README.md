@@ -1,6 +1,8 @@
 # output
 
-Use this folder for project deliverables and final outputs.
+Store local deliverables under the [owning Task folder](../WORKFLOW.md).
+They are ignored by default. For approved sync outputs follow the mapped
+Task location. Exclude internal contexts and reviewer files.
 
 Examples:
 

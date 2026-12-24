@@ -1,4 +1,4 @@
-# AI Project Collaboration Contract
+# AI Workdesk Collaboration Contract
 
 ## Purpose and Roles
 
@@ -8,9 +8,9 @@ state, scope, priorities, domain responsibility and consequential decisions.
 Agents may structure evidence, propose options, create authorized artifacts and
 validate work without inventing project direction or approval.
 
-The generic template supports mixed project types. Specialize it only when a
-concrete project need justifies additional development, documentation, analysis
-or writing rules.
+The [Task workflow](WORKFLOW.md) separates the lifetime of a Workdesk,
+a commissioned Task and a single working round. Keep project defaults
+lightweight and record specialized methods with the Task that needs them.
 
 ## Authority and Decisions
 

@@ -73,8 +73,15 @@ Resident contract.
   automatically. Invoke initialization, review, template sync,
   consistency checks, retrospectives, local creation and `commit-milestone`
   explicitly.
-- Keep the template generic. Resolve material guidance conflicts before
-  consequential work.
+- In an initialized Workdesk, invoke `review-task` explicitly to assess one
+  maintained Task without edits. Invoke `extract-project` explicitly to plan
+  or perform its authorized transfer to an independent project. Neither
+  workflow runs during ordinary task entry or handoff.
+- Follow [WORKFLOW.md](WORKFLOW.md) in derived Workdesks. Use `add-task` for
+  new commissioned Tasks. Use `start-task` and `handoff-task` for rounds.
+  TASKS.md owns status. Keep each resource with its owning Task and reference
+  it by ID elsewhere. Use `review-document` and `revise-document` explicitly
+  for Task documents. Resolve material conflicts before consequential work.
 
 - Invoke `investigate-question` deliberately by name for concrete project
   questions and a saved report with individual source assessments; ordinary

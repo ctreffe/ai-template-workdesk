@@ -5,6 +5,12 @@ description: Close or pause a repository task by writing a compact versioned han
 
 # Handoff Task
 
+For a Workdesk Task follow [WORKFLOW.md](../../../WORKFLOW.md). First update
+the selected TASK_CONTEXT.md with changed decisions, results, evidence and
+next action. Refresh affected catalog records. Update TASKS.md only for changed
+metadata or lifecycle. Link the Task by safe ID in the handoff. The status
+below describes the round. Preserve unrelated Tasks and private details.
+
 1. Classify the task as `completed`, `paused` or `blocked`.
 2. Review changed hunks, staged state and proportionate evidence. Repeat Git
    inspection only after relevant changes or at a new boundary. Record unneeded

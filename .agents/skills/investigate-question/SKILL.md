@@ -81,7 +81,10 @@ need not all become sources; preserve consequential exclusions and reasons.
 Choose a unique report/material ID after checking existing catalog metadata
 and the exact destination. Follow [research storage and reuse](../../../materials/README.md#research-storage-and-reuse):
 prefer the already configured, identity-checked and approved external materials
-research root; otherwise use ignored `materials/local/research/<report-id>-<slug>.md`.
+research root for the owning Task. Otherwise use ignored
+`materials/local/<task-folder>/research/<report-id>-<slug>.md`.
+For repository maintenance omit the Task folder. Reference the owner's
+catalog ID when another Task draws on the same research.
 Reports and generated data stay unversioned by default. Reuse applicable access,
 write/provider authority and availability evidence; do not set up cloud storage,
 hydrate files or move older reports implicitly. Catalog the actual destination.

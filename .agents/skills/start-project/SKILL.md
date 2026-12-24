@@ -30,6 +30,10 @@ template, not a source-template maintenance checkout or an active project.
    documentation named by `PROJECT_SETUP.md`. Record initialization status and
    date, source-template version and commit, synchronization baseline and
    intentional deviations.
+   Apply [Workdesk setup](../../../PROJECT_SETUP.md#workdesk-setup) within
+   this intake. Check the empty register or preserve existing rows on resume.
+   Retain WORKFLOW.md, DOCUMENT_WORKFLOW.md and the Task skills in the
+   derived project. After setup use add-task for a commissioned first Task.
    Follow [Project Mission During Initialization](../../../PROJECT_SETUP.md#project-mission-during-initialization)
    to capture the concrete mission from the existing answers, preserving
    maintainer domain control and truthful README disclosure.

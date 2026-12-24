@@ -1,6 +1,6 @@
 # Decision Records
 
-This directory is the default location for durable decision records in projects derived from the AI Project Template.
+This directory is the default location for durable decision records in projects derived from the AI Workdesk Template.
 
 Use the record type that matches the decision:
 
@@ -8,7 +8,7 @@ Use the record type that matches the decision:
 - `ADR` - Architecture Decision Record for technical architecture, tooling, data flow, configuration, lifecycle or implementation-structure decisions.
 - `DDR` - Documentation Decision Record for documentation structure, audience, terminology, screenshot, link, publication or documentation QA decisions.
 
-The generic template defaults to PDRs, but derived projects may mix record types when the project work crosses domains.
+The Workdesk template defaults to PDRs, but derived projects may mix record types when the project work crosses domains.
 
 ## Naming
 

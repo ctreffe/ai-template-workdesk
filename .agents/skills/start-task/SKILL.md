@@ -7,6 +7,12 @@ description: Start a new bounded repository task with lean context reconstructio
 
 Establish only the context needed for the requested objective.
 
+In an initialized Workdesk follow [WORKFLOW.md](../../../WORKFLOW.md).
+Resolve the selected Task in TASKS.md and load only its authorized
+TASK_CONTEXT.md and relevant resources. Reconcile its next action with
+the request. Use [add-task](../add-task/SKILL.md) for a requested new
+maintained assignment. A working round or repository change needs no new ID.
+
 A clarification, status request or continuation of the same objective is not
 new task entry. Reuse already established context and evidence while their
 inputs remain unchanged. Refresh changed or uncertain authority, scope and

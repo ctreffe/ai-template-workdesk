@@ -19,7 +19,21 @@ access, privacy and publication boundaries.
 
 # Project Setup Guide
 
-This document describes how to initialize a new project from the AI Project Template.
+This document describes how to initialize a new project from the AI Workdesk Template.
+
+## Workdesk setup
+
+Use the existing intake to identify the common subject, boundaries, safe
+register metadata and local or approved synchronized storage. Record these
+in PROJECT_CONTEXT.md. Follow WORKFLOW.md for the Task layout, including
+the first Task. Verify an approved sync root and marker before dependent
+work. Preserve existing mappings and project-owned entries on resume.
+
+Keep TASKS.md empty unless work is commissioned. Retain the Task context
+scaffold and document workflow. Verify the register, catalog, ignore rules
+and links without creating example Tasks. After successful setup, use
+add-task for a requested first assignment. Do not invent a project deadline,
+a sample deliverable or an obligatory toolchain.
 
 It is primarily used during project creation and should normally remain in a
 derived repository as a record of its initialization method. Record lifecycle
@@ -195,6 +209,7 @@ above. Review and adapt:
 - `README.md` and `README.de.md`
 - `TEMPLATE_README.md` and `TEMPLATE_README.de.md`
 - `PROJECT_CONTEXT.md`
+- `WORKFLOW.md`, `TASKS.md`, `templates/TASK_CONTEXT.md` and `DOCUMENT_WORKFLOW.md`
 - `AGENTS.md`
 - `COLLABORATION.md`
 - `DECISIONS.md`
@@ -282,7 +297,7 @@ Do not store private, confidential or unlicensed material in versioned folders u
 
 Use `decisions/` when the project has real decision records to store. PDRs are the default for generic project decisions, while ADRs or DDRs may be added when the decision subject is technical or documentation-specific.
 
-For data- or file-oriented projects, decide whether the project should distinguish raw inputs, reviewed derivatives and generated outputs. A project may remain based on the generic template while adopting selected development practices for scripts, validation and reproducible rebuild commands.
+For data- or file-oriented projects, decide whether the project should distinguish raw inputs, reviewed derivatives and generated outputs. A project may remain a Workdesk while adopting selected development practices for scripts, validation and reproducible rebuild commands.
 
 When a folder such as `input/` or `output/` gets a project-specific role, add or update a short README in that folder without weakening the input classifications.
 
@@ -290,17 +305,9 @@ When a folder such as `input/` or `output/` gets a project-specific role, add or
 
 # 5. Create the Initial Roadmap
 
-Derive the roadmap from project intent and desired end state.
-
-The initial roadmap should identify:
-
-- the first useful milestone
-- the next few planned steps
-- what each step should produce
-- what decisions or uncertainties each step addresses
-- what remains intentionally out of scope
-
-Record the roadmap in `PROJECT_CONTEXT.md` or a dedicated roadmap document.
+Record only selected Workdesk-wide priorities in `PROJECT_CONTEXT.md`.
+Keep Task progress in the register and individual contexts. When there
+is no shared milestone yet, say so and remove unused placeholders.
 
 ---
 
@@ -394,7 +401,7 @@ chore: initialize project from AI template
 Example description:
 
 ```text
-Initialize the project from the AI Project Template.
+Initialize the project from the AI Workdesk Template.
 
 Adapt the project context, README, repository metadata and working folders for
 the new project. Establish the initial project intent and roadmap.
@@ -470,7 +477,7 @@ reuse existing approval and obtain any missing installation/download authority
 before applying it. Verify the interpreter and a minimal relevant import or
 original command; defer optional tools without blocking unrelated work.
 
-Keep the generic project free of Python setup when its tasks do not need it.
+Keep the Workdesk free of Python setup when its tasks do not need it.
 
 ## Project-local Codex configuration
 

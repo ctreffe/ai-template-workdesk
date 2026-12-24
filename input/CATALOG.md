@@ -5,6 +5,10 @@ outside the repository. Put only metadata suitable for Git here; keep sensitive
 details in ignored `CATALOG.local.md` and device-specific resolutions in
 ignored `PATHS.local.md`.
 
+For Task resources, record the owning Task ID in Notes. Consumers cite
+this stable resource ID in their own contexts. Keep sensitive metadata
+in the approved ignored catalog. See [Task ownership](../WORKFLOW.md#keep-resources-with-their-owner).
+
 | ID | Description | Kind | Content location | Assistant access | Git content | External sharing | Source version or retrieval state | Integrity | Last verified | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `<source-id>` | `<safe description>` | `<file | dataset | service | URL | other>` | `<intake | restricted | local | versioned | stable URL or logical external location>` | `<not approved | approved scope>` | `<no | yes | not applicable>` | `<not approved | approved scope>` | `<version, timestamp or mutability note>` | `<checksum, validation or not applicable>` | `<date>` | `<provenance or handling notes>` |

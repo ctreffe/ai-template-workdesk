@@ -5,6 +5,12 @@ description: Capture or update an existing idea in the appropriate project, sour
 
 # Record Idea
 
+In an initialized Workdesk, [IDEAS.md](../../../IDEAS.md) holds proposed
+assignments and extensions. [TASKS.md](../../../TASKS.md) holds commissioned
+work. When selected, use [add-task](../add-task/SKILL.md) or update the
+existing Task's context. Link the promoted idea to the verified Task ID
+after setup. Source-template ideas stay with the template.
+
 Use implicitly for a clear request such as "keep this idea for later" or "add
 this to the template's ideas". Discussion, a request for assessment or an
 agent-generated suggestion alone does not authorize a write. Capture a supplied

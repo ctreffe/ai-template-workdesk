@@ -1,8 +1,8 @@
-# AI Project Template
+# AI Workdesk Template
 
-[![Status](https://img.shields.io/badge/status-stable-green)](VERSION)
-[![Version](https://img.shields.io/github/v/tag/ctreffe/ai-template-project?label=version)](CHANGELOG.md)
-[![License](https://img.shields.io/github/license/ctreffe/ai-template-project)](LICENSE)
+[![Status](https://img.shields.io/badge/status-in%20development-blue)](VERSION)
+[![Version](https://img.shields.io/badge/version-0.1.0-blue)](CHANGELOG.md)
+[![License](https://img.shields.io/github/license/ctreffe/ai-template-workdesk)](LICENSE)
 
 > [!NOTE]
 > **AI Collaboration**
@@ -10,9 +10,8 @@
 > This repository is developed and maintained through human-AI collaboration.
 > Final domain judgment remains with the maintainer.
 >
-> This repository maintains the generic AI Project Template.
->
-> The template documents AI-assisted collaboration practices, context handoff, decision records and repository conventions for structured project work.
+> The AI Workdesk Template supports ongoing collaboration on related tasks.
+> Each Task has its own context and maintains its resources.
 >
 > The collaboration contract is maintained in [COLLABORATION.md](COLLABORATION.md).
 
@@ -48,9 +47,13 @@
 The [template mission](PHILOSOPHY.md#template-mission) defines its purpose,
 expected outcomes and boundaries. Concrete project goals remain maintainer-owned.
 
-The AI Project Template is a generic starting point for projects that benefit from structured collaboration, explicit context, documented decisions and reliable handoff between work sessions. It is intentionally not limited to software development: it supports research, planning, concept work, process design, operational projects and mixed project types.
+A Workdesk is a lasting workspace for a subject. Today you compare routes.
+Tomorrow you prepare a map. Both Tasks can use the same generator. The first
+Task maintains it, and the second records its ID and the revision it used.
 
-The template provides a repository-first collaboration model, local Codex rules, scoped collaboration skills, retained setup guidance, a current-state project context, documentation and repository standards, decision-record guidance and optional working folders. It is a project method and repository foundation, not a domain-specific framework.
+The [Task register](TASKS.md) shows where each assignment stands. The
+[workflow](WORKFLOW.md) explains how to start, resume and verify work.
+[Documents](DOCUMENT_WORKFLOW.md) stay with the Task that maintains them.
 
 ## Core Principle
 
@@ -65,19 +68,22 @@ The public AI templates form a small templateverse: a family of related template
 - [AI Project Template](https://github.com/ctreffe/ai-template-project) is the generic starting point for structured project work, research, planning, concept work, process design and mixed projects.
 - [AI Dev Template](https://github.com/ctreffe/ai-template-dev) is for development-oriented projects where code, scripts, automation, validation, architecture or release workflows are central.
 - [AI Documentation Template](https://github.com/ctreffe/ai-template-docs) is for technical documentation projects such as user guides, admin guides, operating procedures, tutorials, migration guides and documentation sites.
+- [AI Workdesk Template](https://github.com/ctreffe/ai-template-workdesk) organizes related tasks in a lasting workspace with reusable resources and flexible tools.
 
 ## When to Use This Template
 
-Use the Project Template when the project shape is still open or when several kinds of work need one coherent project memory. It is well suited to discovery, planning, research, coordination, process design and projects that may later become more specialized.
+Choose Workdesk when the subject stays the same while assignments change.
+A quick follow-up can stay with an existing Task. Choose tools and checks
+for the outcome at hand.
 
-Start from a specialized template when the primary work is already clear:
+After initialization, try a sequence like this:
 
-- choose the Dev Template for implementation, tests, automation and releases;
-- choose the Documentation Template for audience-oriented technical documentation and publication;
-Hybrid projects may deliberately combine specialist workflows, for example Dev
-and Documentation, while retaining their own coherent mission. When a project
-clearly specializes, document the transition and adopt the fitting source
-template; do not continue indefinitely without the applicable specialist methods.
+1. `$add-task Compare two routes for our next trip.`
+2. `Resume TASK-0001 and account for the revised distance.`
+3. `$review-task Check TASK-0001 before we close it.`
+
+The ID is illustrative. The register starts empty. If a Task grows into
+an independent project, use `$extract-project` to manage the transition.
 
 ## Project Initialization
 
@@ -181,6 +187,11 @@ read only a matching detail section when needed.
 | [`manage-codex-config`](.agents/skills/manage-codex-config/SKILL.md) | Agent or explicit | Manage custom project config, shared setup/storage changes and recovery. |
 | [`start-project`](.agents/skills/start-project/SKILL.md) | Explicit | Initialize a new, uninitialized derived project from the retained setup guidance. |
 | [`review-project`](.agents/skills/review-project/SKILL.md) | Explicit | Produce a comprehensive neutral inventory of project state and evidence gaps. |
+| [`add-task`](.agents/skills/add-task/SKILL.md) | Agent or explicit | Create a commissioned Task with a context, resource assignments and register entry. |
+| [`review-document`](.agents/skills/review-document/SKILL.md) | Explicit | Critique a Task document and suggest concrete improvements. |
+| [`revise-document`](.agents/skills/revise-document/SKILL.md) | Explicit | Reconcile accepted DOCX or PDF feedback with the maintained source. |
+| [`review-task`](.agents/skills/review-task/SKILL.md) | Explicit | Review one Workdesk Task, its resources, results and readiness to resume without editing it. |
+| [`extract-project`](.agents/skills/extract-project/SKILL.md) | Explicit | Plan or carry out an authorized transfer of a Workdesk Task into an independent project while preserving ownership and references. |
 | [`manage-external-storage`](.agents/skills/manage-external-storage/SKILL.md) | Explicit | Set up optional external storage, connect a host or check selected local files. |
 | [`update-session`](.agents/skills/update-session/SKILL.md) | Explicit | Refresh an approved one-way session copy of current working-tree sources on demand. |
 | [`manage-restricted-storage`](.agents/skills/manage-restricted-storage/SKILL.md) | Explicit | Set up a restricted area, maintain approved metadata and distinguish setup from protection evidence. |
@@ -282,26 +293,19 @@ maintained locations.
 
 ## Recommended Workflow
 
-Projects proceed from maintainer intent through small, reviewable project loops:
+1. Decide whether to resume an existing Task, retain an idea or commission
+   a new assignment with `$add-task`.
+2. Read the entry in [TASKS.md](TASKS.md) and its context. Choose sources,
+   tools and checks appropriate to the result.
+3. Cite resources owned by other Tasks by catalog ID. Maintain changes to
+   the original with its owner.
+4. Check the result and update the context. Change the status in the
+   register only when the Task's lifecycle changes.
+5. Use `$handoff-task` to record the round. The Task may still be active
+   when a working round ends.
 
-```text
-Intent -> Roadmap -> Produce -> Review -> Check -> Record -> Continue
-```
-
-1. Establish or confirm the repository baseline.
-2. Review the maintainer intent, desired end state and current roadmap.
-3. Select the smallest useful step that reduces uncertainty or produces a reviewable result.
-4. Create or revise the project file, result or other relevant project content.
-5. Review or validate the result and make limitations visible.
-6. Update affected context, documentation and decision records.
-7. Prepare a regular working commit with an appropriate Conventional Commit prefix.
-8. Continue until the milestone objective is satisfied.
-9. Close the milestone separately by reconciling current state, versioning and history.
-
-Routine new tasks use the lean `start-task` skill. Invoke `$review-project` for
-a comprehensive neutral inventory, `$sync-template` for source-template
-updates, `$check-consistency` for internal diagnosis and
-`$perform-retrospective` for a collaboration review.
+Use `$review-task` to assess one Task. Reserve `$review-project` for an
+inventory of the entire project.
 
 ## Git Index and Protected Git Actions
 
@@ -325,14 +329,16 @@ Decision Records preserve why consequential choices were made. Choose the prefix
 - **ADR — Architecture Decision Record:** technical architecture, tooling, formats, automation or another durable technical structure in a derived project.
 - **DDR — Documentation Decision Record:** documentation structure, terminology, audience-facing material, publication rules or documentation QA.
 
-The generic template defaults to PDRs and explains the model in [DECISIONS.md](DECISIONS.md). Use [decisions/](decisions) only for decisions whose rationale will matter to future collaborators; small routine choices do not need a record.
+The Workdesk template defaults to PDRs and explains the model in [DECISIONS.md](DECISIONS.md). Use [decisions/](decisions) only for decisions whose rationale will matter to future collaborators; small routine choices do not need a record.
 
 ## Repository Structure
 
 ### Entry Points and Project Memory
 
 - **`README.md` and `README.de.md`** introduce the project, explain how to start and link to the deeper rules in English and German.
-- **`PROJECT_CONTEXT.md`** is the primary re-entry point. It records current intent, status, roadmap, baseline, validation state, open decisions and the next useful step rather than duplicating the full project history.
+- **[TASKS.md](TASKS.md)** owns status and points to each Task's internal context.
+- **[WORKFLOW.md](WORKFLOW.md)** explains intake, resumption and resource reuse.
+- **`PROJECT_CONTEXT.md`** records the common purpose, defaults and Workdesk roadmap.
 - **`CHANGELOG.md` and `VERSION`** describe completed states and version history. They are updated when a versioned milestone is completed, not merely when work begins.
 
 ### Collaboration and Operating Rules
@@ -397,7 +403,7 @@ Record the source-template version and commit, initialization status, last harmo
    path, answer no more than six unanswered fundamental questions while the
    agent applies the remaining setup files automatically.
 3. Review the initialized repository state, validation results and proposed first commit.
-4. Let the agent keep `PROJECT_CONTEXT.md` current as the concise project handoff during later work.
+4. Keep shared rules in `PROJECT_CONTEXT.md` and the state of each assignment in its Task context.
 5. Work in small files, results or changes derived from maintainer-owned intent, boundaries and success criteria.
 6. Distinguish raw inputs, reviewed derivatives and generated outputs before granting access, versioning or publication.
 7. Record consequential decisions in `decisions/` and validate results before presenting them as complete.
@@ -409,7 +415,7 @@ Record the source-template version and commit, initialization status, last harmo
 
 ## Maintainer Tool Setup
 
-The generic template has no mandatory domain toolchain. A practical local baseline is:
+The Workdesk template has no mandatory domain toolchain. A practical local baseline is:
 
 - [Git](https://git-scm.com/downloads) and a maintainer-controlled client such as [GitHub Desktop](https://desktop.github.com/download/);
 - a text or Markdown editor such as [Visual Studio Code](https://code.visualstudio.com/download);
@@ -423,7 +429,7 @@ Prefer project-local environments such as `.venv/` or `node_modules/` over globa
 
 Use `$sync-template` to compare a concrete project with a verified source-template baseline and adopt selected developments. Use `$check-consistency` separately for internal contradictions, and `$perform-retrospective` for collaboration practices, handoffs, decision-making and work rhythm. Mixed projects may reveal both generic improvements and evidence that a more specialized template would be the better long-term home.
 
-Treat observations from a derived project as candidates rather than automatic template rules. Evaluate whether they recur, remain useful outside their original context and belong in the generic template or a domain specialization. Derived projects and their Decision Records remain authoritative for project-specific choices.
+Treat observations from a derived project as candidates rather than automatic template rules. Evaluate whether they recur, remain useful outside their original context and belong in the Workdesk template or a domain specialization. Derived projects and their Decision Records remain authoritative for project-specific choices.
 
 The maintainer coordinates cross-template evolution in a private governance repository named `ai-templateverse`. It records shared conventions, deliberate specializations and evidence from derived projects. The repository is intentionally not linked because template users do not need access to it.
 
